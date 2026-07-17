@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Happy Birthday Polina ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+
+        background: linear-gradient(135deg, #ffe3f3, #dff3ff, #fff7fb);
+
+        overflow-x: hidden;
+
+        color: #444;
+
+        position: relative;
+
+        min-height: 100vh;
+      }
+
+      /* ---------- BACKGROUND ---------- */
+
+      body::before {
+        content: "";
+
+        position: fixed;
+
+        width: 100%;
+
+        height: 100%;
+
+        left: 0;
+
+        top: 0;
+
+        background:
+          radial-gradient(
+            circle at 20% 20%,
+            rgba(255, 255, 255, 0.6),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 80% 40%,
+            rgba(255, 255, 255, 0.7),
+            transparent 25%
+          ),
+          radial-gradient(
+            circle at 30% 90%,
+            rgba(255, 255, 255, 0.5),
+            transparent 25%
+          );
+
+        z-index: -2;
+      }
+
+      .blur {
+        position: fixed;
+
+        width: 450px;
+
+        height: 450px;
+
+        border-radius: 50%;
+
+        filter: blur(120px);
+
+        opacity: 0.45;
+
+        z-index: -1;
+
+        animation: move 15s infinite alternate;
+      }
+
+      .blur1 {
+        background: #ff9cd7;
+
+        left: -150px;
+
+        top: -120px;
+      }
+
+      .blur2 {
+        background: #91d8ff;
+
+        right: -120px;
+
+        bottom: -120px;
+
+        animation-delay: 5s;
+      }
+
+      @keyframes move {
+        100% {
+          transform: translateY(80px) translateX(60px);
+        }
+      }
+
+      /* ---------- HEARTS ---------- */
+
+      .hearts {
+        position: fixed;
+
+        width: 100%;
+
+        height: 100%;
+
+        pointer-events: none;
+
+        overflow: hidden;
+
+        z-index: 0;
+      }
+
+      .heart {
+        position: absolute;
+
+        color: #ff7db7;
+
+        animation: fall linear infinite;
+
+        opacity: 0.6;
+      }
+
+      @keyframes fall {
+        0% {
+          transform: translateY(-100px) rotate(0deg);
+
+          opacity: 0;
+        }
+
+        10% {
+          opacity: 0.8;
+        }
+
+        100% {
+          transform: translateY(110vh) rotate(360deg);
+
+          opacity: 0;
+        }
+      }
+
+      /* ---------- HERO ---------- */
+
+      .hero {
+        min-height: 100vh;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        padding: 40px;
+
+        position: relative;
+      }
+
+      .hero-card {
+        width: 100%;
+
+        max-width: 900px;
+
+        background: rgba(255, 255, 255, 0.35);
+
+        backdrop-filter: blur(18px);
+
+        border: 1px solid rgba(255, 255, 255, 0.5);
+
+        border-radius: 40px;
+
+        padding: 80px;
+
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+        text-align: center;
+
+        animation: appear 1.4s;
+      }
+
+      @keyframes appear {
+        from {
+          opacity: 0;
+
+          transform: translateY(50px);
+        }
+
+        to {
+          opacity: 1;
+
+          transform: translateY(0);
+        }
+      }
+
+      .hero h1 {
+        font-size: 80px;
+
+        font-family: "Great Vibes", cursive;
+
+        color: #ff63a8;
+
+        margin-bottom: 20px;
+      }
+
+      .hero h2 {
+        font-size: 38px;
+
+        margin-bottom: 25px;
+
+        font-weight: 600;
+
+        color: #6abdf3;
+      }
+
+      .hero p {
+        font-size: 20px;
+
+        line-height: 1.8;
+
+        max-width: 650px;
+
+        margin: auto;
+      }
+
+      /* ---------- BUTTON ---------- */
+
+      .btn {
+        display: inline-block;
+
+        margin-top: 45px;
+
+        padding: 18px 45px;
+
+        background: linear-gradient(45deg, #ff8cc9, #8ed4ff);
+
+        color: white;
+
+        border-radius: 50px;
+
+        font-size: 18px;
+
+        font-weight: 600;
+
+        text-decoration: none;
+
+        transition: 0.4s;
+
+        box-shadow: 0 15px 35px rgba(255, 120, 190, 0.35);
+      }
+
+      .btn:hover {
+        transform: translateY(-5px) scale(1.05);
+
+        box-shadow: 0 20px 40px rgba(255, 120, 190, 0.5);
+      }
+
+      /* ---------- SECTION ---------- */
+
+      section {
+        padding: 110px 10%;
+      }
+
+      .title {
+        text-align: center;
+
+        font-size: 55px;
+
+        font-family: "Great Vibes";
+
+        color: #ff67b2;
+
+        margin-bottom: 70px;
+      }
+
+      /* ---------- PHOTO ---------- */
+
+      .photo-box {
+        display: flex;
+
+        justify-content: center;
+      }
+
+      .frame {
+        width: 360px;
+
+        height: 460px;
+
+        padding: 15px;
+
+        background: linear-gradient(45deg, #ffd7ec, #d3f0ff, #ffffff);
+
+        border-radius: 35px;
+
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+
+        animation: float 4s ease-in-out infinite;
+      }
+
+      .frame img {
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+        border-radius: 25px;
+      }
+
+      @keyframes float {
+        50% {
+          transform: translateY(-15px);
+        }
+      }
+
+      .photo-text {
+        text-align: center;
+
+        margin-top: 25px;
+
+        font-size: 18px;
+
+        color: #777;
+      }
+
+      /* ---------- MESSAGE ---------- */
+
+      .message {
+        max-width: 950px;
+
+        margin: auto;
+
+        background: rgba(255, 255, 255, 0.4);
+
+        backdrop-filter: blur(20px);
+
+        padding: 60px;
+
+        border-radius: 35px;
+
+        box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+
+        font-size: 20px;
+
+        line-height: 2;
+
+        text-align: center;
+      }
+
+      /* ---------- CARDS ---------- */
+
+      .cards {
+        display: grid;
+
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+        gap: 30px;
+
+        margin-top: 60px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.45);
+
+        padding: 35px;
+
+        border-radius: 30px;
+
+        text-align: center;
+
+        transition: 0.4s;
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+      }
+
+      .card:hover {
+        transform: translateY(-12px);
+      }
+
+      .card span {
+        font-size: 55px;
+
+        display: block;
+
+        margin-bottom: 20px;
+      }
+
+      .card h3 {
+        margin-bottom: 15px;
+
+        color: #ff70b7;
+      }
+
+      .card p {
+        line-height: 1.8;
+      }
+
+      /* ДАЛІ БУДЕ У ЧАСТИНІ 2 */
+      /* ===============================
+   GALLERY
+================================== */
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 60px;
+      }
+
+      .gallery-item {
+        background: rgba(255, 255, 255, 0.45);
+        padding: 15px;
+        border-radius: 30px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+        transition: 0.4s;
+      }
+
+      .gallery-item:hover {
+        transform: translateY(-12px) rotate(2deg);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+
+      .gallery-item p {
+        margin-top: 15px;
+        text-align: center;
+        font-weight: 500;
+        color: #666;
+      }
+
+      /* ===============================
+   QUOTE
+================================== */
+
+      .quote {
+        max-width: 900px;
+
+        margin: auto;
+
+        padding: 60px;
+
+        background: rgba(255, 255, 255, 0.4);
+
+        backdrop-filter: blur(20px);
+
+        border-radius: 35px;
+
+        text-align: center;
+
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      .quote h2 {
+        font-family: "Great Vibes", cursive;
+
+        font-size: 58px;
+
+        color: #ff72b8;
+
+        margin-bottom: 25px;
+      }
+
+      .quote p {
+        font-size: 22px;
+
+        line-height: 2;
+      }
+
+      /* ===============================
+   FOOTER
+================================== */
+
+      footer {
+        padding: 120px 20px;
+
+        text-align: center;
+      }
+
+      footer h2 {
+        font-size: 75px;
+
+        font-family: "Great Vibes", cursive;
+
+        color: #ff66ad;
+
+        margin-bottom: 20px;
+      }
+
+      footer p {
+        font-size: 22px;
+
+        color: #666;
+
+        margin-bottom: 40px;
+      }
+
+      footer span {
+        font-size: 90px;
+
+        animation: pulse 2s infinite;
+
+        display: inline-block;
+      }
+
+      @keyframes pulse {
+        50% {
+          transform: scale(1.2);
+        }
+      }
+
+      /* ===============================
+   SCROLL ANIMATION
+================================== */
+
+      .hidden {
+        opacity: 0;
+
+        transform: translateY(60px);
+
+        transition: 1s;
+      }
+
+      .show {
+        opacity: 1;
+
+        transform: translateY(0);
+      }
+
+      /* ===============================
+   RESPONSIVE
+================================== */
+
+      @media (max-width: 900px) {
+        .hero-card {
+          padding: 50px 35px;
+        }
+
+        .hero h1 {
+          font-size: 58px;
+        }
+
+        .hero h2 {
+          font-size: 28px;
+        }
+
+        .title {
+          font-size: 44px;
+        }
+
+        .message {
+          padding: 35px;
+
+          font-size: 18px;
+        }
+
+        .frame {
+          width: 300px;
+
+          height: 390px;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .hero {
+          padding: 20px;
+        }
+
+        .hero-card {
+          padding: 35px 20px;
+
+          border-radius: 25px;
+        }
+
+        .hero h1 {
+          font-size: 48px;
+        }
+
+        .hero h2 {
+          font-size: 24px;
+        }
+
+        .hero p {
+          font-size: 17px;
+        }
+
+        .btn {
+          padding: 15px 30px;
+
+          font-size: 16px;
+        }
+
+        .title {
+          font-size: 36px;
+        }
+
+        .message {
+          padding: 25px;
+
+          font-size: 17px;
+        }
+
+        .frame {
+          width: 260px;
+
+          height: 340px;
+        }
+
+        .gallery-item img {
+          height: 250px;
+        }
+
+        footer h2 {
+          font-size: 55px;
+        }
+
+        footer span {
+          font-size: 70px;
+        }
+      }
+
+      /* ===============================
+   END STYLE
+================================== */
+    </style>
+  </head>
+
+  <body>
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+    <div class="hearts" id="hearts"></div>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Happy Birthday</h1>
+
+        <h2>Поліна 💖</h2>
+
+        <p>
+          Сьогодні особливий день, адже світ став яскравішим саме тоді, коли
+          народилася ти. Нехай кожен день приносить тобі щастя, усмішки, любов
+          та безліч незабутніх моментів.
+        </p>
+
+        <a href="#photo" class="btn"> ✨ Open Your Surprise ✨ </a>
+      </div>
+    </section>
+
+    <section id="photo">
+      <h2 class="title hidden">Ти неймовірна 🌸</h2>
+
+      <div class="photo-box hidden">
+        <div>
+          <div class="frame">
+            <img src="images/photo_3_2026-07-18_00-21-53.jpg" alt="Polina" />
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="title hidden">Для тебе 💌</h2>
+
+      <div class="message hidden">
+        Дорога Поліно!
+
+        <br /><br />
+
+        Вітаю тебе з Днем народження! 🎂💕 Бажаю, щоб кожен новий день дарував
+        тобі море щастя, натхнення, щирих усмішок та теплих обіймів. Нехай поруч
+        завжди будуть люди, які цінують тебе, підтримують та роблять твоє життя
+        ще прекраснішим. Залишайся такою ж доброю, щирою, красивою та
+        неймовірною людиною. Нехай здійснюються навіть найсміливіші мрії, а
+        життя буде наповнене пригодами, любов'ю, подорожами, успіхом та
+        незабутніми моментами. З Днем Народження! ❤️✨
+      </div>
+    </section>
+
+    <section>
+      <h2 class="title hidden">Бажаю тобі 🌷</h2>
+
+      <div class="cards">
+        <div class="card hidden">
+          <span>💖</span>
+
+          <h3>Любові</h3>
+
+          <p>Щоб поруч завжди були люди, які щиро тебе люблять.</p>
+        </div>
+
+        <div class="card hidden">
+          <span>🌸</span>
+
+          <h3>Щастя</h3>
+
+          <p>Щоб усмішка ніколи не сходила з твого обличчя.</p>
+        </div>
+
+        <div class="card hidden">
+          <span>✨</span>
+
+          <h3>Мрій</h3>
+
+          <p>Нехай здійснюється усе, про що ти мрієш.</p>
+        </div>
+
+        <div class="card hidden">
+          <span>🌈</span>
+
+          <h3>Пригод</h3>
+
+          <p>Яскравих подорожей, емоцій та нових відкриттів.</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
+<!-- ===============================
+     GALLERY
+================================ -->
+
+<section id="gallery">
+
+    <h2 class="title hidden">
+        Наші спогади 📸
+    </h2>
+
+    <div class="gallery">
+
+        <div class="gallery-item hidden">
+            <img src="images/photo_5_2026-07-18_00-21-53.jpg" alt="">
+            <p>❤️ Найкращий день</p>
+        </div>
+
+        <div class="gallery-item hidden">
+            <img src="images/photo_2_2026-07-18_00-27-06.jpg" alt="">
+            <p>🌸 Посмішка, яку неможливо забути</p>
+        </div>
+
+        <div class="gallery-item hidden">
+            <img src="images/photo_1_2026-07-18_00-27-06.jpg" alt="">
+            <p>✨ Ще одна щаслива мить</p>
+        </div>
+
+        <div class="gallery-item hidden">
+            <img src="images/photo_2026-07-18_00-23-02.jpg" alt="">
+            <p>💖 Назавжди в серці</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===============================
+     QUOTE
+================================ -->
+
+<section>
+
+    <div class="quote hidden">
+
+        <h2>
+            Для найдорожчої Поліни 💕
+        </h2>
+
+        <p>
+
+            Нехай кожен новий день дарує тобі ще більше щастя,
+            тепла, щирих людей та незабутніх моментів.
+
+            Пам'ятай, що ти неймовірна людина,
+            яка заслуговує тільки на найкраще.
+
+            Бажаю, щоб у твоєму житті завжди було місце
+            для любові,
+            пригод,
+            усмішок,
+            здійснення мрій
+            та справжнього щастя.
+
+            ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===============================
+     MUSIC
+================================ -->
+
+
+
+<!-- ===============================
+     FOOTER
+================================ -->
+
+<footer>
+
+    <h2 class="hidden">
+
+        Happy Birthday,
+        Polina
+
+    </h2>
+
+    <p class="hidden">
+
+        Бажаю тобі безмежного щастя,
+        любові,
+        здоров'я,
+        яскравих емоцій
+        та здійснення всіх мрій.
+
+        Нехай кожен день буде наповнений
+        усмішками,
+        теплом,
+        пригодами
+        та людьми,
+        які роблять тебе щасливою.
+
+        ❤️
+
+    </p>
+
+    <span class="hidden">
+
+        🎂
+
+    </span>
+
+</footer>
+
+<script>
+
+/* ===============================
+   FALLING HEARTS
+================================ */
+
+const hearts = document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"%";
+
+    heart.style.fontSize=(10+Math.random()*30)+"px";
+
+    heart.style.animationDuration=(5+Math.random()*8)+"s";
+
+    heart.style.animationDelay=Math.random()*5+"s";
+
+    hearts.appendChild(heart);
+
+}
+
+/* ===============================
+   SCROLL ANIMATION
+================================ */
+
+const hidden=document.querySelectorAll(".hidden");
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+},{
+threshold:.2
+});
+
+hidden.forEach(el=>observer.observe(el));
+
+/* ===== ПРОДОВЖЕННЯ У PART 4 ===== */
+/* ===============================
+   BUTTON EFFECT
+================================ */
+
+const button = document.querySelector(".btn");
+
+button.addEventListener("click", () => {
+
+    createConfetti();
+
+});
+
+/* ===============================
+   CONFETTI
+================================ */
+
+function createConfetti(){
+
+    for(let i=0;i<120;i++){
+
+        const confetti=document.createElement("div");
+
+        confetti.style.position="fixed";
+        confetti.style.left=Math.random()*100+"vw";
+        confetti.style.top="-20px";
+        confetti.style.width="10px";
+        confetti.style.height="10px";
+        confetti.style.borderRadius=Math.random()>0.5?"50%":"2px";
+
+        const colors=[
+            "#ff8cc9",
+            "#ffd6ec",
+            "#8ed4ff",
+            "#ffffff",
+            "#ffc4e1"
+        ];
+
+        confetti.style.background=
+            colors[Math.floor(Math.random()*colors.length)];
+
+        confetti.style.pointerEvents="none";
+        confetti.style.zIndex="9999";
+
+        document.body.appendChild(confetti);
+
+        const duration=3000+Math.random()*2000;
+
+        confetti.animate([
+
+            {
+                transform:"translateY(0) rotate(0deg)",
+                opacity:1
+            },
+
+            {
+                transform:
+                `translate(${(Math.random()-0.5)*400}px,
+                ${window.innerHeight+100}px)
+                rotate(${Math.random()*720}deg)`,
+
+                opacity:0
+
+            }
+
+        ],{
+
+            duration:duration,
+
+            easing:"ease-out"
+
+        });
+
+        setTimeout(()=>{
+
+            confetti.remove();
+
+        },duration);
+
+    }
+
+}
+
+/* ===============================
+   FLOATING SPARKLES
+================================ */
+
+setInterval(()=>{
+
+    const sparkle=document.createElement("div");
+
+    sparkle.innerHTML="✨";
+
+    sparkle.style.position="fixed";
+    sparkle.style.left=Math.random()*100+"vw";
+    sparkle.style.top=Math.random()*100+"vh";
+    sparkle.style.fontSize=(12+Math.random()*18)+"px";
+    sparkle.style.pointerEvents="none";
+    sparkle.style.opacity=".8";
+    sparkle.style.zIndex="2";
+
+    document.body.appendChild(sparkle);
+
+    sparkle.animate([
+
+        {
+            transform:"scale(0)",
+            opacity:0
+        },
+
+        {
+            transform:"scale(1.3)",
+            opacity:1
+        },
+
+        {
+            transform:"scale(0)",
+            opacity:0
+        }
+
+    ],{
+
+        duration:2500
+
+    });
+
+    setTimeout(()=>{
+
+        sparkle.remove();
+
+    },2500);
+
+},500);
+
+/* ===============================
+   TITLE
+================================ */
+
+document.title="🎂 Happy Birthday Polina 💖";
+
+</script>
+
+</body>
+
+</html>
